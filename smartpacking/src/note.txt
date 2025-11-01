@@ -1,0 +1,35 @@
+/*
+END OF FILES
+-----------------------------------------
+Notes & expected backend endpoints (brief):
+- POST /api/auth/login -> { email, password } returns { token }
+- POST /api/auth/register -> register user
+- GET /api/auth/me -> current user
+- GET /api/parking-lots -> list of lots
+- GET /api/parking-lots/{id}/slots -> list of slots for lot
+- GET /api/slots/{slotId} -> slot detail
+- POST /api/bookings -> { slotId } returns { bookingId }
+- GET /api/bookings/{bookingId} -> booking detail
+- GET /api/bookings/my -> bookings for current user
+- POST /api/payments -> { bookingId, method }
+
+
+To run:
+1) Create React app, paste files accordingly
+2) npm install
+3) npm start
+
+
+*/
+
+Login / Register, ParkingLots, ParkingSlots, 
+Booking, Payment, BookingHistory pages
+
+apiClient (Axios) with token interceptor
+
+AuthContext and simple Protected route wrapper
+
+useLocalStorage hook and Tailwind setup notes
+
+Example POST/GET endpoints the backend should expose 
+(login, register, parking-lots, slots, bookings, payments)
